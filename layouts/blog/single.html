@@ -28,31 +28,23 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   
   <style>
-    /* Terminal7 Color Scheme from Asimi */
+    /* Reading palette: near-black surfaces, one restrained accent.
+       All prose pairs clear WCAG AA on every surface. */
     :root {
-      --prompt-border: #F952F9;
-      --chat-border: #F4DB53;
-      --text-color: #01FAFA;
-      --warning: #F4DB53;
-      --error: #F54545;
-      --prompt-background: #271D30;
-      --pane-background: #000000;
-      --dark-border: #373702;
-      
-      --bg-primary: #000000;
-      --bg-secondary: #0a0a0a;
-      --bg-card: #271D30;
-      --text-primary: #f1f5f9;
-      --text-secondary: #a0a0a0;
-      --text-muted: #666666;
-      --accent-primary: #01FAFA;
-      --accent-secondary: #F952F9;
-      --border-color: #373702;
-      
-      --gradient-hero: linear-gradient(135deg, #F952F9 0%, #01FAFA 100%);
-      --gradient-1: linear-gradient(135deg, #F952F9 0%, #01FAFA 50%, #F4DB53 100%);
-      --shadow-glow: 0 0 60px rgba(249, 82, 249, 0.2);
-      
+      --bg-primary: #0d0d0d;
+      --bg-card: #161616;
+      --bg-chip: #1c1c1c;
+
+      --text-primary: #e9e9e9;
+      --text-secondary: #b4b4b4;
+      --text-muted: #949494;
+
+      --accent-primary: #6fc9c9;
+      --accent-hover: #a8e6e6;
+
+      --border-color: #2a2a2a;
+      --border-strong: #3d3d3d;
+
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
     }
@@ -74,9 +66,9 @@
       right: 0;
       z-index: 1000;
       padding: 1rem 2rem;
-      background: rgba(0, 0, 0, 0.9);
+      background: rgba(13, 13, 13, 0.92);
       backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--dark-border);
+      border-bottom: 1px solid var(--border-color);
     }
 
     .nav-container {
@@ -91,10 +83,7 @@
       font-family: var(--font-mono);
       font-size: 1.5rem;
       font-weight: 700;
-      background: var(--gradient-hero);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      color: var(--text-primary);
       text-decoration: none;
     }
 
@@ -111,7 +100,7 @@
       transition: color 0.2s;
     }
 
-    .nav-links a:hover { color: var(--text-color); }
+    .nav-links a:hover { color: var(--accent-primary); }
 
     article {
       max-width: 750px;
@@ -139,13 +128,13 @@
 
     .wide-table th, .wide-table td {
       padding: 0.5rem 0.75rem;
-      border: 1px solid var(--dark-border);
+      border: 1px solid var(--border-color);
       text-align: center;
     }
 
     .wide-table th {
-      background: var(--bg-card);
-      color: var(--text-color);
+      background: var(--bg-chip);
+      color: var(--text-primary);
       font-weight: 600;
     }
 
@@ -154,7 +143,7 @@
     }
 
     .wide-table tr:nth-child(even) {
-      background: rgba(39, 29, 48, 0.3);
+      background: rgba(28, 28, 28, 0.6);
     }
 
     .article-header {
@@ -172,7 +161,7 @@
       transition: color 0.2s;
     }
 
-    .back-link:hover { color: var(--text-color); }
+    .back-link:hover { color: var(--accent-primary); }
 
     .article-date {
       font-size: 0.9rem;
@@ -185,10 +174,8 @@
       font-weight: 700;
       line-height: 1.2;
       margin-bottom: 1rem;
-      background: var(--gradient-1);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
     }
 
     .article-tags {
@@ -199,11 +186,11 @@
 
     .tag {
       padding: 0.25rem 0.75rem;
-      background: var(--bg-card);
-      border: 1px solid var(--dark-border);
+      background: var(--bg-chip);
+      border: 1px solid var(--border-color);
       border-radius: 100px;
       font-size: 0.8rem;
-      color: var(--chat-border);
+      color: var(--text-secondary);
     }
 
     .article-content {
@@ -213,13 +200,14 @@
     .article-content h2 {
       font-size: 1.75rem;
       margin: 2.5rem 0 1rem;
-      color: var(--text-color);
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
     }
 
     .article-content h3 {
       font-size: 1.35rem;
       margin: 2rem 0 0.75rem;
-      color: var(--text-color);
+      color: var(--text-primary);
     }
 
     .article-content p {
@@ -228,15 +216,15 @@
     }
 
     .article-content a {
-      color: var(--text-color);
+      color: var(--accent-primary);
       text-decoration: none;
-      border-bottom: 1px dotted var(--text-color);
-      transition: all 0.2s;
+      border-bottom: 1px solid var(--border-strong);
+      transition: color 0.2s, border-color 0.2s;
     }
 
     .article-content a:hover {
-      color: var(--prompt-border);
-      border-bottom-color: var(--prompt-border);
+      color: var(--accent-hover);
+      border-bottom-color: var(--accent-hover);
     }
 
     .article-content ul, .article-content ol {
@@ -252,15 +240,14 @@
     .article-content code {
       font-family: var(--font-mono);
       font-size: 0.9em;
-      background: var(--bg-card);
+      background: var(--bg-chip);
       padding: 0.2em 0.4em;
       border-radius: 4px;
-      color: var(--chat-border);
+      color: var(--text-primary);
     }
 
     .article-content pre {
-      background: var(--pane-background);
-      border: 1px solid var(--chat-border);
+      border: 1px solid var(--border-strong);
       border-radius: 8px;
       padding: 1.25rem;
       overflow-x: auto;
@@ -271,11 +258,10 @@
       background: none;
       padding: 0;
       font-size: 0.9rem;
-      color: var(--text-primary);
     }
 
     .article-content blockquote {
-      border-left: 3px solid var(--prompt-border);
+      border-left: 3px solid var(--border-strong);
       padding-left: 1.5rem;
       margin: 1.5rem 0;
       color: var(--text-secondary);
@@ -287,11 +273,12 @@
       height: auto;
       border-radius: 8px;
       margin: 1.5rem 0;
-      border: 1px solid var(--dark-border);
+      border: 1px solid var(--border-color);
     }
 
     .article-content strong {
       color: var(--text-primary);
+      font-weight: 600;
     }
 
     .article-content em {
@@ -300,14 +287,14 @@
 
     .article-content hr {
       border: none;
-      border-top: 1px solid var(--dark-border);
+      border-top: 1px solid var(--border-color);
       margin: 2rem 0;
     }
 
     .article-footer {
       margin-top: 4rem;
       padding-top: 2rem;
-      border-top: 1px solid var(--dark-border);
+      border-top: 1px solid var(--border-color);
     }
 
     .share-section {
@@ -327,30 +314,30 @@
 
     .share-links a {
       padding: 0.5rem 1rem;
-      background: var(--bg-card);
-      border: 1px solid var(--dark-border);
+      background: var(--bg-chip);
+      border: 1px solid var(--border-color);
       border-radius: 6px;
       color: var(--text-secondary);
       text-decoration: none;
       font-size: 0.9rem;
-      transition: all 0.2s;
+      transition: color 0.2s, border-color 0.2s;
     }
 
     .share-links a:hover {
-      border-color: var(--prompt-border);
-      color: var(--prompt-border);
+      border-color: var(--border-strong);
+      color: var(--accent-hover);
     }
 
     footer {
       padding: 3rem 2rem;
-      border-top: 1px solid var(--dark-border);
+      border-top: 1px solid var(--border-color);
       text-align: center;
       color: var(--text-muted);
       font-size: 0.875rem;
     }
 
     footer a {
-      color: var(--prompt-border);
+      color: var(--accent-primary);
       text-decoration: none;
     }
 
