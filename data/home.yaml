@@ -88,17 +88,17 @@ ministers:
 principles:
   title: "Key Principles"
   items:
-    - term: "Zhengming (正名)"
-      description: "Never guess; ask. A misnamed requirement becomes a misnamed function, so when intent is ambiguous the court halts and asks instead of inventing what you meant."
-    - term: "仁 Ren"
+    - term: "正名"
+      description: "Use the right name and Never guess; ask. A misnamed requirement becomes a misnamed function, so when intent is ambiguous the court halts and asks instead of inventing what you meant."
+    - term: "仁 "
       description: "Benevolence. Software is read by people who are tired and in a hurry, so the court writes the plainest, kindest code it can rather than the cleverest."
-    - term: "义 Yi"
+    - term: "义 "
       description: "Righteousness. A change does exactly what its edict asked and nothing more — no drive-by rewrites, no silent scope creep."
-    - term: "礼 Li"
+    - term: "礼 "
       description: "Propriety. Rituals are the YAML workflows and guardrails every change passes through, so the process holds even when the person at the keyboard changes."
-    - term: "智 Zhi"
+    - term: "智 "
       description: "Wisdom. The court seeks the smallest change that solves the problem, and calls in the Strategist for a battle plan before a large campaign instead of charging ahead."
-    - term: "信 Xin"
+    - term: "信 "
       description: "Trustworthiness. Every seal, test run and verdict is written to Heaven's ledger, so the code's history can be audited instead of merely believed."
 
 features:

@@ -981,7 +981,7 @@
       <h3 class="section-title">{{ .Site.Data.home.principles.title | safeHTML }}</h3>
       <div class="principles-row">
         {{ range .Site.Data.home.principles.items }}
-        <span class="principle-badge"><strong>{{ .term }}</strong> — {{ .description }}</span>
+        <span class="principle-badge"><strong>{{ .term }}</strong> {{ .description }}</span>
         {{ end }}
       </div>
     </div>
