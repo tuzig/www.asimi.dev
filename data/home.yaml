@@ -102,10 +102,6 @@ principles:
     - term: "信 Xin"
       description: "Trustworthiness"
 
-court_guide:
-  text: "Read the full guide →"
-  href: "https://github.com/afittestide/asimi-cli/blob/main/RULER_GUIDE.md"
-
 features:
   title: "Batteries Included"
   items:

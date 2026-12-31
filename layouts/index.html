@@ -698,21 +698,6 @@
       color: var(--text-color);
     }
 
-    .court-guide-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      color: var(--text-color);
-      text-decoration: none;
-      font-weight: 500;
-      margin-top: 2.5rem;
-      transition: color 0.2s;
-    }
-
-    .court-guide-link:hover {
-      color: var(--prompt-border);
-    }
-
     /* Become a Contributor Section */
     .become-a-contributor {
       padding: 6rem 2rem;
@@ -998,10 +983,6 @@
         {{ range .Site.Data.home.principles.items }}
         <span class="principle-badge"><strong>{{ .term }}</strong> — {{ .description }}</span>
         {{ end }}
-      </div>
-
-      <div style="text-align: center;">
-        <a href="{{ .Site.Data.home.court_guide.href }}" target="_blank" rel="noopener" class="court-guide-link">{{ .Site.Data.home.court_guide.text | safeHTML }}</a>
       </div>
     </div>
   </section>
