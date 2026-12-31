@@ -1,7 +1,6 @@
 hero:
-  headline_line1: "Become The Ruler"
-  headline_line2: "of Your Projects"
-  subheadline: "Asimi is an open-source, multi-model, single-daemon harness. It governs your projects by an imperial court so your codebase moves with intent, not chaos."
+  headline_line1: "Rule your Software Project"
+  subheadline: "Not a co-pilot, nor a coding assistant. Asimi mimics the fittest governance system - one survived for over a millennium. It puts you in the Ruler's throne served by an imperial court."
   primary_button: "Get Started →"
   secondary_button: "View on GitHub"
 
@@ -90,17 +89,17 @@ principles:
   title: "Key Principles"
   items:
     - term: "Zhengming (正名)"
-      description: "Never guess; ask"
+      description: "Never guess; ask. A misnamed requirement becomes a misnamed function, so when intent is ambiguous the court halts and asks instead of inventing what you meant."
     - term: "仁 Ren"
-      description: "Benevolence"
+      description: "Benevolence. Software is read by people who are tired and in a hurry, so the court writes the plainest, kindest code it can rather than the cleverest."
     - term: "义 Yi"
-      description: "Righteousness"
+      description: "Righteousness. A change does exactly what its edict asked and nothing more — no drive-by rewrites, no silent scope creep."
     - term: "礼 Li"
-      description: "Propriety"
+      description: "Propriety. Rituals are the YAML workflows and guardrails every change passes through, so the process holds even when the person at the keyboard changes."
     - term: "智 Zhi"
-      description: "Wisdom"
+      description: "Wisdom. The court seeks the smallest change that solves the problem, and calls in the Strategist for a battle plan before a large campaign instead of charging ahead."
     - term: "信 Xin"
-      description: "Trustworthiness"
+      description: "Trustworthiness. Every seal, test run and verdict is written to Heaven's ledger, so the code's history can be audited instead of merely believed."
 
 features:
   title: "Batteries Included"
@@ -116,7 +115,7 @@ features:
       description: "Based on the fittest dev tool ever made. If you know ex/vi/vim/neovim, you already know Asimi."
     - icon: "🏝️"
       title: "Podman Sandboxes"
-      description: "Agent's shell runs in its own container. Your host system stays protected while the models works freely."
+      description: "Agent's shell runs in its own container. Your host system stays protected while the model works freely."
     - icon: "🦙"
       title: "Multiple LLM Providers"
       description: "Support for any OpenAI API v1 compatible services. Use your preferred model."
